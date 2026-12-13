@@ -1,11 +1,11 @@
 {
-  "version": "3.16.0-beta",
+  "version": "4.0.0",
   "cli": {
-    "x86_64-linux": "sha256-9oZ1VAO3ZDFpx6C/WyvOzln8s1OLi4cs/Ph9mNuPW10=",
-    "aarch64-linux": "sha256-xzB0x0Tzkzz1JmGcvhaV3g6sR4Gnp+fpikcwaeZAbSM="
+    "x86_64-linux": "sha256-EQKKJPLE9Cf1+1Tr+B8Z59vV/YlKItV5zvH7dm7ibWo=",
+    "aarch64-linux": "sha256-0ObVGs4WHWqnuoZWDEX9V2Id3SDqTVHLdF2Z5p6LCSs="
   },
   "desktop": {
-    "x86_64-linux": "sha256-gFmq7/+Mo9oYNvCcB8aR0snaYljbIauzgm/PHmVKgqc=",
-    "aarch64-linux": "sha256-NJAwSBoeY83Lyl9fGpSr0+eCdNYtsYfmeZJuN1XG1ko="
+    "x86_64-linux": "sha256-lGx4GujBezUvnhctMrs37/NnuIbs3DihOLDXfBh2S/Y=",
+    "aarch64-linux": "sha256-6Q3Lb59KI478pdL8ihoBShSyloXcULYbKzc82+deOUk="
   }
 }
